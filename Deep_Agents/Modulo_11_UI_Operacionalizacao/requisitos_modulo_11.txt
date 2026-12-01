@@ -1,0 +1,10 @@
+deepagents
+deepagents-cli
+langchain
+langgraph
+tavily-python
+python-dotenv
+jupyterlab
+ipykernel
+fastapi
+uvicorn
