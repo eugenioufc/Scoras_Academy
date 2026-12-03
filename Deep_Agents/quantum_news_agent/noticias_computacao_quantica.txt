@@ -1,0 +1,52 @@
+NOTÍCIAS DE COMPUTAÇÃO QUÂNTICA — 2026-12-02
+================================================================
+
+1. Alice & Bob’s Roadmap: Our Path to Useful Quantum Computing - Alice & Bob
+Fonte: Alice & Bob | Publicado: Tue, 01 Dec 2026 17:44:45 GMT
+Resumo: Alice & Bob apresenta seu roteiro para alcançar a computação quântica útil. A empresa detalha as etapas e inovações necessárias para tornar a tecnologia quântica prática e acessível. O foco está em superar desafios técnicos e avançar na pesquisa.
+Link: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UZi1QbmVZSE56RlRKUzRwdGo4anptY2kxUDMzdWhXSm5GcHB6bTlLWFNob3FqS1FMQlFfM2hyTjhMeG5TTk5BeXVTeWY0OXhHck51WUtFcXNuWEZxSWZjRXVCOA?oc=5
+
+2. MIT and Quantum Machines Demonstrate Real-Time Reinforcement Learning Atom Cooling in 7.3 Microseconds on OPX+ - Quantum Computing Report
+Fonte: Quantum Computing Report | Publicado: Wed, 02 Dec 2026 04:09:55 GMT
+Resumo: O MIT e a Quantum Machines demonstraram o resfriamento de átomos em tempo real usando aprendizado por reforço em 7,3 microssegundos. Esta inovação foi realizada na plataforma OPX+, destacando avanços significativos na manipulação de sistemas quânticos. A técnica promete melhorar a eficiência dos processos quânticos.
+Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZGxITlB1bGVJQnhCb08wRDg2dDRVMUhEd292MmdHeTBBbjRBTWJ0SkRrRXd0aWREU3pTZjFOR2FCYmVkQWZvTE9DaF9zRXFpQUF5cDJWdUNWdHl2Y2I2bnRMclEyQkNJNUVEZjZ1bWZJNjNvUU95cExNbTJmaE5QV2pZSHpTeXAzbkx4OEtVc0VSQjNGV1U3VVA4TUU2QU0yd0ozalJwcUpUa2hlVTVPV0s0TF9Pa01KcDFHbG9oWUtCX2RDeTZSMDlYUk1lSzNhWG85Qkw4V0twdVRTUWfSAeMBQVVfeXFMT2E4M20zcUZZNzZXQlk5UjROM0hOZDV1VjJMaEV1QnNVYm43eDNLcEdYNHhrc0JONWl5UVhqX3NwMmJ0Zk1kMTJYeFFReU05d1YzZDNZbXMyUENtN0hoMzIyUDhlNWMzUEJVVmdxYnBuTEdwNUgxZkVpaUY0cXNpNmlYdDBvSVBjMTlFODVuQ2I0cTh2bExiWGZlWDdsNGF5SzhHX1p6cEpIdTJxN1dRckdOaGE1UEJLN254VEFlcFZ6OVNGLXhnczc5MkU2anExMF81d2k5N19lQ0VDeE9rZ3Q3S2c?oc=5
+
+3. Why Quantum Computing Belongs on Every Campus’s Radar - EdTech Magazine
+Fonte: EdTech Magazine | Publicado: Tue, 01 Dec 2026 17:35:03 GMT
+Resumo: A computação quântica está se tornando uma área essencial para instituições acadêmicas. O artigo discute a importância de integrar essa tecnologia nos currículos universitários. A inclusão visa preparar estudantes para futuras oportunidades no campo quântico.
+Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxQOFhleklLYmJQNlZzRkNwMkxJRm5qeUtrck9uTVNRUVIxbnRvUEVCQ1BHdGhGRF9PazNQWmlXbnRqRUlSV3FKc2Q1QzJWUkNpakFCS19FSDhGM2hVdG83X2l2UnFwTmRvVGlGNkJabGhGVTlEU0prSU5rWXpOTzFlT0o2aGJvakYtcVJhbGVGYi04WUhmUE9pX1B6Q1k0Nld1?oc=5
+
+4. Quantum Computing Inc. (QUBT) Stock Price, News, Quote & History - Yahoo! Finance Canada
+Fonte: Yahoo! Finance Canada | Publicado: Tue, 01 Dec 2026 16:33:43 GMT
+Resumo: A Yahoo! Finance Canada fornece informações sobre o preço das ações, notícias e histórico da Quantum Computing Inc. (QUBT). A empresa está no centro das atenções devido ao seu papel no avanço da tecnologia quântica. Investidores estão atentos aos desenvolvimentos e tendências do mercado.
+Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DU29Nd2x3ZFFXMVdEd0p5TmJsSy15MTlOeUdjX0Z0aGM2cDUwbjhkOE5vZ2x0NnBjUDRtR0VHN0JlMDgzX2pWQWV0NnpZUmxDanc?oc=5
+
+5. Q-CTRL Expands Fire Opal into Fault-Tolerant Quantum Computing - Q-CTRL
+Fonte: Q-CTRL | Publicado: Tue, 01 Dec 2026 09:45:55 GMT
+Resumo: A Q-CTRL anunciou a expansão do Fire Opal para incluir computação quântica tolerante a falhas. Este avanço visa melhorar a estabilidade e a confiabilidade dos sistemas quânticos. A empresa continua a liderar inovações no campo da computação quântica.
+Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxOMnZGeUZ6NTVkcGlYTHNkeHFZakk3bEJ5b2YwUURpcU1LV25zdThEWE0yMllqalFMNUZsOVUtWnk2QTI1Vnk3YkJMSXZWZmkyTm5UY1IxVGQ2b3VJSE8xSVgxeVpOYWZSNkpmS2FaemtZY2tLd21lbWFpNFVPTG1SUU8tZFpLSmlvSVhZRkdLOA?oc=5
+
+6. Classiq and Diraq Partner on Fault-Tolerant Silicon Quantum Computing - The Quantum Insider
+Fonte: The Quantum Insider | Publicado: Tue, 01 Dec 2026 13:11:40 GMT
+Resumo: Classiq e Diraq anunciaram uma parceria para desenvolver computação quântica em silício tolerante a falhas. A colaboração visa superar limitações atuais e melhorar a eficiência dos qubits de silício. Este avanço pode acelerar a adoção de tecnologias quânticas.
+Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxORVM2T2ZaT0QyaUxURHdRWGpoNXd4VWxvZExUVGZzNXBrWGpTR19QUnAzYk9lc2dMWnVmWTQwSTRmbGEwN2l4d3BCWU9RYTB4OGhVNi1XUVczajFyRTBieUdlbU5IRjFQZ2VDWmNSWklzVW54QWExMFc0WGsyUzY0cHJPMXgtM2VWRnpENlJGMWhfdkZVZGRaYTlKTkw?oc=5
+
+7. 10 Companies Hiring Quantum Computing Specialists - Built In
+Fonte: Built In | Publicado: Tue, 01 Dec 2026 17:35:10 GMT
+Resumo: O artigo lista dez empresas que estão contratando especialistas em computação quântica. A demanda por profissionais qualificados neste campo está crescendo rapidamente. As empresas buscam talentos para impulsionar suas iniciativas quânticas.
+Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlZHMnBQLXNYR2pNMUVUOW1SMVhSWEs3UnhHOEN6cmhILUpsbzEzNnpzRk5saXhZNEs2OHExcEYtdmdweEZxMUlmYTU5T3dQWUppSGFueVZSZWNKbkVIakZFb0VmcGo2SEIzT0NLemhYOFZVdGl0QW1NUGY5TzFxTg?oc=5
+
+8. News | Quantum computing firm Xanadu leases entire building at Toronto's T3 Junction - CoStar
+Fonte: CoStar | Publicado: Tue, 01 Dec 2026 19:34:34 GMT
+Resumo: A Xanadu, empresa de computação quântica, alugou um prédio inteiro no T3 Junction em Toronto. Esta expansão reflete o crescimento e a ambição da empresa no setor quântico. A nova instalação servirá como um centro de inovação e desenvolvimento.
+Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUVuTGFzM1BmaFZ5QkwxaWVaM2xVTGFvU2ltd1J0VXBBNm5CR1hwNE9kQTM2ZDBzQktaRldfT2U4MlZlVFhEM0U4ck95TjVsRU5rVDM2YU1HR2lleHFIZ29WUXFrd0RYWENRR2dZRTROV3BLU2tmZVExakEzR2J5TmRObHNVc0RkLVMwMlczQXVNMlVhelRjX2tsZFFLLTZQTzMyNVpyQlcxV0U0S3oydEdUYlRXWWhR?oc=5
+
+9. December 2026 IEEE Quantum Week: Quantum’s Growing Computing Role - LightCounting
+Fonte: LightCounting | Publicado: Tue, 01 Dec 2026 19:18:12 GMT
+Resumo: A IEEE Quantum Week de dezembro de 2026 destacou o papel crescente da computação quântica. O evento reuniu especialistas para discutir avanços e desafios no campo. A conferência sublinhou a importância da colaboração internacional em pesquisa quântica.
+Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWswUDJ2YWtScFFTVkhVSmxiWXJzb3BJeDVPbGVYRlFqbV9Ka0x4Ui16NlhzTGtwZV9uNDBDUjFwc0tfbGRpc3lwa09oZUNDUF96NVp3X0p1ZnZQWFhRal91dkxfekZxUUM2QXlCbmxwS0RDTTRiODNCTUpGeXl4d1U3d2stRTZIVFBXa1E4Mi1mNUNqdW8wMWYxRi1iQmxMYnk0aEhOWVh4YVZiS0pFUA?oc=5
+
+10. France's Quandela Raises €130 Million, Targets Fault-Tolerant Quantum Computing by 2029 - BigGo Finance
+Fonte: BigGo Finance | Publicado: Wed, 02 Dec 2026 01:26:00 GMT
+Resumo: A Quandela, empresa francesa, levantou €130 milhões para desenvolver computação quântica tolerante a falhas até 2029. O financiamento visa acelerar a pesquisa e o desenvolvimento de tecnologias quânticas robustas. Este investimento destaca o crescente interesse no potencial da computação quântica.
+Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE5DVzNJdkVOcV81dGZ1ZW1MSXZCM1plcWJLVWIyUVFUU1ZMVlNVaXEtR3BLX2N2VjcyTTNGaFk2T3pJN1ktaWRrM2dJNXRzbVRTak1EdW0wMmdiTEc0RmROUnRNT1U2NThUdUlfZmkzQ1Z1STA0T1E?oc=5

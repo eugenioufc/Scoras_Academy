@@ -1,0 +1,4230 @@
+{
+  "all_files": [
+    {
+      "student_key": "A001",
+      "institution": "Estácio",
+      "program": "ANÁLISE E DESENVOLVIMENTO DE SISTEMAS",
+      "average": null,
+      "start": null,
+      "records": [
+        {
+          "inicio": "2013.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "ISENTO",
+          "codigo": "CCT0307",
+          "cr": null,
+          "freq": null,
+          "nota": null,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2013.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "ISENTO",
+          "codigo": "CCT0308",
+          "cr": null,
+          "freq": null,
+          "nota": null,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2013.2",
+          "componente": "MATEMÁTICA APLICADA À COMPUTAÇÃO",
+          "situacao": "APROVADO",
+          "codigo": "CCT0350",
+          "cr": null,
+          "freq": null,
+          "nota": 6.0,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2013.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "ISENTO",
+          "codigo": "CCT0411",
+          "cr": null,
+          "freq": null,
+          "nota": null,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2013.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "ISENTO",
+          "codigo": "CCT0412",
+          "cr": null,
+          "freq": null,
+          "nota": null,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2013.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "ISENTO",
+          "codigo": "CCT0413",
+          "cr": null,
+          "freq": null,
+          "nota": null,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2013.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "ISENTO",
+          "codigo": "CCT0414",
+          "cr": null,
+          "freq": null,
+          "nota": null,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2013.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0457",
+          "cr": null,
+          "freq": null,
+          "nota": 7.3,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2013.2",
+          "componente": "LÍNGUA PORTUGUESA",
+          "situacao": "REPROVADO",
+          "codigo": "CEL0014",
+          "cr": null,
+          "freq": null,
+          "nota": 4.3,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2014.1",
+          "componente": "MODELAGEM DE DADOS",
+          "situacao": "APROVADO",
+          "codigo": "CCT0273",
+          "cr": null,
+          "freq": null,
+          "nota": 7.0,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2014.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0416",
+          "cr": null,
+          "freq": null,
+          "nota": 7.8,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2014.1",
+          "componente": "LÍNGUA PORTUGUESA",
+          "situacao": "REPROVADO",
+          "codigo": "CEL0014",
+          "cr": null,
+          "freq": null,
+          "nota": 5.0,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2014.1",
+          "componente": "PLANEJAMENTO DE CARREIRA E SUCESSO PROFISSIONAL",
+          "situacao": "APROVADO",
+          "codigo": "GST0917",
+          "cr": null,
+          "freq": null,
+          "nota": 6.5,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2018.1",
+          "componente": "IMPLEMENTAÇÃO DE BANCO DE DADOS",
+          "situacao": "APROVADO",
+          "codigo": "CCT0083",
+          "cr": null,
+          "freq": null,
+          "nota": 6.7,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2018.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0109",
+          "cr": null,
+          "freq": null,
+          "nota": 8.1,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2018.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0313",
+          "cr": null,
+          "freq": null,
+          "nota": 8.7,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2018.1",
+          "componente": "TECNOLOGIAS PARA INTERNET II",
+          "situacao": "APROVADO",
+          "codigo": "CCT0423",
+          "cr": null,
+          "freq": null,
+          "nota": 6.0,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2018.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0431",
+          "cr": null,
+          "freq": null,
+          "nota": 8.0,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2018.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0432",
+          "cr": null,
+          "freq": null,
+          "nota": 10.0,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2018.1",
+          "componente": "LÍNGUA PORTUGUESA",
+          "situacao": "APROVADO",
+          "codigo": "CEL0014",
+          "cr": null,
+          "freq": null,
+          "nota": 8.0,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2018.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "GST0056",
+          "cr": null,
+          "freq": null,
+          "nota": 10.0,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2018.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0080",
+          "cr": null,
+          "freq": null,
+          "nota": 8.3,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2018.2",
+          "componente": "PROGRAMAÇÃO II",
+          "situacao": "APROVADO",
+          "codigo": "CCT0418",
+          "cr": null,
+          "freq": null,
+          "nota": 7.0,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2018.2",
+          "componente": "SISTEMAS OPERACIONAIS",
+          "situacao": "APROVADO",
+          "codigo": "CCT0311",
+          "cr": null,
+          "freq": null,
+          "nota": 7.0,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2018.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0316",
+          "cr": null,
+          "freq": null,
+          "nota": 8.0,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2018.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0433",
+          "cr": null,
+          "freq": null,
+          "nota": 8.0,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2019.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0281",
+          "cr": null,
+          "freq": null,
+          "nota": 7.8,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2019.1",
+          "componente": "CENÁRIOS DE TECNOLOGIA DA INFORMAÇÃO",
+          "situacao": "APROVADO",
+          "codigo": "CCT0410",
+          "cr": null,
+          "freq": null,
+          "nota": 7.0,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2019.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0462",
+          "cr": null,
+          "freq": null,
+          "nota": 9.0,
+          "fim": null,
+          "ch": 176
+        },
+        {
+          "inicio": "2019.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0425",
+          "cr": null,
+          "freq": null,
+          "nota": 7.0,
+          "fim": null,
+          "ch": 88
+        }
+      ],
+      "source": "documento_001.pdf",
+      "chars": 7432,
+      "sha256": "717e27af6096d9e38c68aa36e0c9ca9efbc64aef575a6bce94bb5e5056f546e3",
+      "records_count": 30
+    },
+    {
+      "student_key": "A002",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA ELÉTRICA",
+      "average": 8.41,
+      "start": null,
+      "records": [
+        {
+          "inicio": "7/2023",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Ciência de dados aplicada à saúde",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.0,
+          "fim": "12/2023",
+          "ch": 64
+        },
+        {
+          "inicio": "7/2023",
+          "componente": "SEMINÁRIOS EM PROCESSAMENTO DA ENERGIA",
+          "situacao": "APROVADO",
+          "codigo": "THP7199",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "12/2023",
+          "ch": 64
+        },
+        {
+          "inicio": "7/2023",
+          "componente": "ENGENHARIA DE SOFTWARE",
+          "situacao": "APROVADO",
+          "codigo": "TIP8415",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.4,
+          "fim": "12/2023",
+          "ch": 64
+        },
+        {
+          "inicio": "7/2023",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 75.0,
+          "nota": 8.0,
+          "fim": "12/2023",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2024",
+          "componente": "ESTÁGIO DE DOCÊNCIA II",
+          "situacao": "APROVADO",
+          "codigo": "THP0196",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "9/2024",
+          "ch": 64
+        },
+        {
+          "inicio": "10/2024",
+          "componente": "ESTÁGIO DE DOCÊNCIA III",
+          "situacao": "APROVADO",
+          "codigo": "THP0213",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "3/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.5,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Estudos Avançados Smart Grid e Smart Home",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "CONTROLE ADAPTATIVO PREDITIVO",
+          "situacao": "APROVADO",
+          "codigo": "THP7911",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 7.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.0,
+          "fim": "8/2025",
+          "ch": 64
+        }
+      ],
+      "source": "documento_002.pdf",
+      "chars": 3933,
+      "sha256": "75f62f5eb5e3cc3fbfd0e1ab1119136d55f476d383d8f9e1d16adab261259527",
+      "records_count": 10
+    },
+    {
+      "student_key": "A003",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.88,
+      "start": null,
+      "records": [
+        {
+          "inicio": "2/2024",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 90.62,
+          "nota": 10.0,
+          "fim": "9/2024",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2024",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "9/2024",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2024",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "10/2024",
+          "ch": 64
+        },
+        {
+          "inicio": "10/2024",
+          "componente": "ESTÁGIO DE DOCÊNCIA II",
+          "situacao": "APROVADO",
+          "codigo": "THP0196",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "3/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "10/2024",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 90.62,
+          "nota": 9.5,
+          "fim": "3/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA III",
+          "situacao": "APROVADO",
+          "codigo": "THP0213",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "10/2024",
+          "componente": "PROFICIÊNCIA EM LÍNGUA ESTRANGEIRA",
+          "situacao": "APROVADO",
+          "codigo": "THP5555",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "12/2025",
+          "ch": 16
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "SEMINÁRIOS EM PROCESSAMENTO DA ENERGIA",
+          "situacao": "REPROVADO",
+          "codigo": "THP7199",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_003.pdf",
+      "chars": 3219,
+      "sha256": "f25756d10aa72adb482bf66ae303f6d554da0958abccd8cdf303fe7f16733560",
+      "records_count": 8
+    },
+    {
+      "student_key": "A004",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA DE TELEINFORMÁTICA",
+      "average": 9.75,
+      "start": null,
+      "records": [
+        {
+          "inicio": "10/2024",
+          "componente": "PROFICIÊNCIA EM LÍNGUA ESTRANGEIRA",
+          "situacao": "APROVADO",
+          "codigo": "TIP5555",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "10/2024",
+          "ch": 16
+        },
+        {
+          "inicio": "10/2024",
+          "componente": "ESTÁGIO DE DOCÊNCIA II",
+          "situacao": "APROVADO",
+          "codigo": "TIP0189",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "3/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "10/2024",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA I",
+          "situacao": "APROVADO",
+          "codigo": "TIP8423",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "3/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA III",
+          "situacao": "APROVADO",
+          "codigo": "TIP0206",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA II",
+          "situacao": "APROVADO",
+          "codigo": "TIP8424",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA III",
+          "situacao": "APROVADO",
+          "codigo": "TIP8425",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA IV",
+          "situacao": "APROVADO",
+          "codigo": "TIP8426",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_004.pdf",
+      "chars": 3129,
+      "sha256": "efbfb41b3bd8d43721d9fc69e7c0a8321f8570f26b952687a2c11d72872f3a71",
+      "records_count": 9
+    },
+    {
+      "student_key": "A004",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA DE TELEINFORMÁTICA",
+      "average": 9.75,
+      "start": null,
+      "records": [
+        {
+          "inicio": "10/2024",
+          "componente": "PROFICIÊNCIA EM LÍNGUA ESTRANGEIRA",
+          "situacao": "APROVADO",
+          "codigo": "TIP5555",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "10/2024",
+          "ch": 16
+        },
+        {
+          "inicio": "10/2024",
+          "componente": "ESTÁGIO DE DOCÊNCIA II",
+          "situacao": "APROVADO",
+          "codigo": "TIP0189",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "3/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "10/2024",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA I",
+          "situacao": "APROVADO",
+          "codigo": "TIP8423",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "3/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA III",
+          "situacao": "APROVADO",
+          "codigo": "TIP0206",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA II",
+          "situacao": "APROVADO",
+          "codigo": "TIP8424",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA III",
+          "situacao": "APROVADO",
+          "codigo": "TIP8425",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA IV",
+          "situacao": "APROVADO",
+          "codigo": "TIP8426",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_005.pdf",
+      "chars": 2913,
+      "sha256": "cf09b37ce3d840f2330b4e7b8b6687964aae32b519dfe8db50636ba615fc734f"
+    },
+    {
+      "student_key": "A005",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA ELÉTRICA",
+      "average": 7.63,
+      "start": null,
+      "records": [
+        {
+          "inicio": "10/2024",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 90.62,
+          "nota": 8.5,
+          "fim": "3/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "METODOLOGIA E REDAÇÃO CIENTÍFICA INTERNACIONAL",
+          "situacao": "APROVADO",
+          "codigo": "TIP8413",
+          "cr": 2,
+          "freq": 93.75,
+          "nota": 9.3,
+          "fim": "7/2025",
+          "ch": 32
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 7.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Estudos Avançados Smart Grid e Smart Home",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 7.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 7.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "RECONHECIMENTO DE PADRÕES",
+          "situacao": "APROVADO",
+          "codigo": "TIP8311",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 7.8,
+          "fim": "4/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_006.pdf",
+      "chars": 3025,
+      "sha256": "c6a6f31910dda9faf91145590c2d9b52de8c8ca24e2787774195eca03bcbc178",
+      "records_count": 6
+    },
+    {
+      "student_key": "A006",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.5,
+      "start": null,
+      "records": [
+        {
+          "inicio": "3/2025",
+          "componente": "PROFICIÊNCIA EM LÍNGUA ESTRANGEIRA",
+          "situacao": "APROVADO",
+          "codigo": "THP5555",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 16
+        },
+        {
+          "inicio": "4/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "4/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Estudos Avançados Smart Grid e Smart Home",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "4/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA II",
+          "situacao": "APROVADO",
+          "codigo": "THP0196",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "SEMINÁRIOS EM PROCESSAMENTO DA ENERGIA",
+          "situacao": "APROVADO",
+          "codigo": "THP7199",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTÁGIO DE DOCÊNCIA III",
+          "situacao": "APROVADO",
+          "codigo": "THP0213",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_007.pdf",
+      "chars": 3203,
+      "sha256": "2b13ca7b17528d376d85b7534586878fd4406648e4a5bf1db09d705b4a4eaa10",
+      "records_count": 9
+    },
+    {
+      "student_key": "A007",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 8.0,
+      "start": null,
+      "records": [
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_008.pdf",
+      "chars": 2598,
+      "sha256": "e377e378790a3f57fe0af2037931a38aaefab2c5b61a5253117b7989d0934686"
+    },
+    {
+      "student_key": "A007",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 8.0,
+      "start": null,
+      "records": [
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2026",
+          "ch": 16
+        }
+      ],
+      "source": "documento_009.pdf",
+      "chars": 2924,
+      "sha256": "0f03d21396cc357ef5b974f339eaeda81f0bf1dc9bd7ed41b71d33b8000d88da",
+      "records_count": 4
+    },
+    {
+      "student_key": "A007",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 8.0,
+      "start": null,
+      "records": [
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_010.pdf",
+      "chars": 2641,
+      "sha256": "32acf33f5080cd891ce9ba3995f0625e23a6deb508ef88fd02802ec9ab52a8d5"
+    },
+    {
+      "student_key": "A008",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.8,
+      "start": null,
+      "records": [
+        {
+          "inicio": "3/2025",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 16
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Estudos Avançados Smart Grid e Smart Home",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "1/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_011.pdf",
+      "chars": 2905,
+      "sha256": "5a859b6eea96df141e6c8f30cec121153325eb7fdec51dc6ed1f10d22e59975f"
+    },
+    {
+      "student_key": "A008",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.8,
+      "start": null,
+      "records": [
+        {
+          "inicio": "3/2025",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 16
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Estudos Avançados Smart Grid e Smart Home",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "8/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "7/2026",
+          "componente": "SEMINÁRIOS EM PROCESSAMENTO DA ENERGIA",
+          "situacao": "APROVADO",
+          "codigo": "THP7199",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "QUALIFICAÇÃO",
+          "situacao": "APROVADO",
+          "codigo": "THP0031",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "10/2026",
+          "ch": 16
+        }
+      ],
+      "source": "documento_012.pdf",
+      "chars": 2899,
+      "sha256": "0c82ea33d1811543e8fb82774fb962c20964be70bff794b99a3f203ac6880212"
+    },
+    {
+      "student_key": "A008",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.8,
+      "start": null,
+      "records": [
+        {
+          "inicio": "3/2025",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 16
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Estudos Avançados Smart Grid e Smart Home",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "1/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_013.pdf",
+      "chars": 2905,
+      "sha256": "293615c990c6b92808efaac0e87f85e00b637cae83c80a8fd211138686ff651a",
+      "records_count": 7
+    },
+    {
+      "student_key": "A009",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA DE TELEINFORMÁTICA",
+      "average": 9.6,
+      "start": null,
+      "records": [
+        {
+          "inicio": "3/2025",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "TIP0082",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "5/2025",
+          "ch": 16
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Estudos Avançados Smart Grid e Smart Home",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA I",
+          "situacao": "APROVADO",
+          "codigo": "TIP8423",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "QUALIFICAÇÃO DE MESTRADO",
+          "situacao": "APROVADO",
+          "codigo": "TIP7066",
+          "cr": 2,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 32
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.5,
+          "fim": "1/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_014.pdf",
+      "chars": 2932,
+      "sha256": "8f89f8b01427efe01fa4cad4e984876952c811e130e6cec31f68b5e2674d77e0",
+      "records_count": 8
+    },
+    {
+      "student_key": "A010",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.75,
+      "start": null,
+      "records": [
+        {
+          "inicio": "8/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA II",
+          "situacao": "APROVADO",
+          "codigo": "THP0196",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTÁGIO DE DOCÊNCIA III",
+          "situacao": "APROVADO",
+          "codigo": "THP0213",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "6/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_015.pdf",
+      "chars": 2783,
+      "sha256": "57f59e9ebe7cfeb0114ad34835c3430ed5db7bee0ed5204994a0e02d492921e3",
+      "records_count": 6
+    },
+    {
+      "student_key": "A011",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.62,
+      "start": null,
+      "records": [
+        {
+          "inicio": "1/2026",
+          "componente": "QUALIFICAÇÃO",
+          "situacao": "APROVADO",
+          "codigo": "THP0031",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "SEMINÁRIOS EM PROCESSAMENTO DA ENERGIA",
+          "situacao": "APROVADO",
+          "codigo": "THP7199",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.0,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.5,
+          "fim": "6/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_016.pdf",
+      "chars": 2903,
+      "sha256": "ba7300b21e4c8d01182b6d55c7c8d7896f465f2a99fd4323c3788a5c376a9a31"
+    },
+    {
+      "student_key": "A011",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.62,
+      "start": null,
+      "records": [
+        {
+          "inicio": "1/2026",
+          "componente": "QUALIFICAÇÃO",
+          "situacao": "APROVADO",
+          "codigo": "THP0031",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "SEMINÁRIOS EM PROCESSAMENTO DA ENERGIA",
+          "situacao": "APROVADO",
+          "codigo": "THP7199",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.0,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.5,
+          "fim": "6/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_017.pdf",
+      "chars": 2903,
+      "sha256": "c5dada9997262cea5e184c4a9dbbaf3aa3b2e8ea79a1d123303bdd6c29df0884"
+    },
+    {
+      "student_key": "A011",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.62,
+      "start": null,
+      "records": [
+        {
+          "inicio": "1/2026",
+          "componente": "QUALIFICAÇÃO",
+          "situacao": "APROVADO",
+          "codigo": "THP0031",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "SEMINÁRIOS EM PROCESSAMENTO DA ENERGIA",
+          "situacao": "APROVADO",
+          "codigo": "THP7199",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.0,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.5,
+          "fim": "6/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_018.pdf",
+      "chars": 2903,
+      "sha256": "056e829e03030f9b32a4d3ddcf5de86599843095d9f312bd20e1222c7311e1ac"
+    },
+    {
+      "student_key": "A011",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.3,
+      "start": null,
+      "records": [
+        {
+          "inicio": "1/2026",
+          "componente": "QUALIFICAÇÃO",
+          "situacao": "APROVADO",
+          "codigo": "THP0031",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "SEMINÁRIOS EM PROCESSAMENTO DA ENERGIA",
+          "situacao": "APROVADO",
+          "codigo": "THP7199",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.0,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.5,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Análise e Controle de Sistemas Não Lineares",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.0,
+          "fim": "7/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_019.pdf",
+      "chars": 2908,
+      "sha256": "d7b86030e23137c4d543cc39695d8bf4bd3c08f3989f57fc43e810b53dc23897"
+    },
+    {
+      "student_key": "A011",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.3,
+      "start": null,
+      "records": [
+        {
+          "inicio": "1/2026",
+          "componente": "QUALIFICAÇÃO",
+          "situacao": "APROVADO",
+          "codigo": "THP0031",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "SEMINÁRIOS EM PROCESSAMENTO DA ENERGIA",
+          "situacao": "APROVADO",
+          "codigo": "THP7199",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.0,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.5,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Análise e Controle de Sistemas Não Lineares",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.0,
+          "fim": "7/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_020.pdf",
+      "chars": 2908,
+      "sha256": "4a3ac6ddb3202b289d79ee77dd001c50a592a47fc4beaa911c04ca155ea8be1a"
+    },
+    {
+      "student_key": "A011",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.3,
+      "start": null,
+      "records": [
+        {
+          "inicio": "1/2026",
+          "componente": "QUALIFICAÇÃO",
+          "situacao": "APROVADO",
+          "codigo": "THP0031",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "SEMINÁRIOS EM PROCESSAMENTO DA ENERGIA",
+          "situacao": "APROVADO",
+          "codigo": "THP7199",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.0,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.5,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Análise e Controle de Sistemas Não Lineares",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.0,
+          "fim": "7/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_021.pdf",
+      "chars": 2970,
+      "sha256": "92ddbc9820c71314e463a71a769632cf8dbe54cd7febe1d04c08054f24c8e5cc",
+      "records_count": 9
+    },
+    {
+      "student_key": "A011",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.62,
+      "start": null,
+      "records": [
+        {
+          "inicio": "1/2026",
+          "componente": "QUALIFICAÇÃO",
+          "situacao": "APROVADO",
+          "codigo": "THP0031",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "SEMINÁRIOS EM PROCESSAMENTO DA ENERGIA",
+          "situacao": "APROVADO",
+          "codigo": "THP7199",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.0,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.5,
+          "fim": "6/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_022.pdf",
+      "chars": 2903,
+      "sha256": "08bd65e694056f14af614f234a965b66b149263a485a199a6b374ce6de733523"
+    },
+    {
+      "student_key": "A012",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA ELÉTRICA",
+      "average": 7.77,
+      "start": null,
+      "records": [
+        {
+          "inicio": "4/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.0,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2026",
+          "componente": "DISPOSITIVOS OPTOELETRÔNICOS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7155",
+          "cr": 4,
+          "freq": 98.43,
+          "nota": 9.0,
+          "fim": "7/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2026",
+          "componente": "FILTRAGEM ADAPTATIVA",
+          "situacao": "APROVADO",
+          "codigo": "TIP7188",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 5.3,
+          "fim": "7/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_023.pdf",
+      "chars": 2491,
+      "sha256": "b72aaf2578087bc3218e8cbc48ea33599b325f6e2ba875930d6c5683534b5759",
+      "records_count": 3
+    },
+    {
+      "student_key": "A013",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.25,
+      "start": null,
+      "records": [
+        {
+          "inicio": "2/2026",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2026",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.0,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2026",
+          "ch": 16
+        }
+      ],
+      "source": "documento_024.pdf",
+      "chars": 2638,
+      "sha256": "050702778734166858c7b46660387aa1c6e89802678f4eb069e2f7627f2cccc9",
+      "records_count": 4
+    },
+    {
+      "student_key": "A013",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.25,
+      "start": null,
+      "records": [
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2026",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.0,
+          "fim": "6/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_025.pdf",
+      "chars": 2494,
+      "sha256": "f6c8c674cd59c68de7e01628f79eb01b8e5c2c8db6ea0263711ea0fa30e401ff"
+    },
+    {
+      "student_key": "A014",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 8.75,
+      "start": null,
+      "records": [
+        {
+          "inicio": "2/2026",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.5,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2026",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.0,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "7/2026",
+          "ch": 16
+        }
+      ],
+      "source": "documento_026.pdf",
+      "chars": 2406,
+      "sha256": "19973132bb5465761f0ba190b084b1ac04213bcb856ea88c91d292d44f842e37"
+    },
+    {
+      "student_key": "A014",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 0.0,
+      "start": null,
+      "records": [],
+      "source": "documento_027.pdf",
+      "chars": 2464,
+      "sha256": "cc6f59bfefee6f74d18a8c8bdff7090adb1ac5a6f42c5277db30118c92822e44",
+      "records_count": 0
+    },
+    {
+      "student_key": "A015",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA DE TELEINFORMÁTICA",
+      "average": 0.0,
+      "start": null,
+      "records": [
+        {
+          "inicio": "2/2026",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "TIP0082",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "3/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "TIP0123",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "5/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA I",
+          "situacao": "APROVADO",
+          "codigo": "TIP8423",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "5/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_028.pdf",
+      "chars": 2598,
+      "sha256": "e4f3e07863a4337dc019900278fd10487d006303bb8a4b1971648c50004dd7ad"
+    },
+    {
+      "student_key": "A015",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA DE TELEINFORMÁTICA",
+      "average": 0.0,
+      "start": null,
+      "records": [
+        {
+          "inicio": "2/2026",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "TIP0082",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "3/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "TIP0123",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "5/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "5/2026",
+          "componente": "QUALIFICAÇÃO DE MESTRADO",
+          "situacao": "APROVADO",
+          "codigo": "TIP7066",
+          "cr": 2,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "5/2026",
+          "ch": 32
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA I",
+          "situacao": "APROVADO",
+          "codigo": "TIP8423",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "5/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_029.pdf",
+      "chars": 2629,
+      "sha256": "f6715133b5a98670a3ba72fdc8a70d2f4a9a305cd8f2b152cead2792bfe20599",
+      "records_count": 4
+    },
+    {
+      "student_key": "A015",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA DE TELEINFORMÁTICA",
+      "average": 0.0,
+      "start": null,
+      "records": [
+        {
+          "inicio": "2/2026",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "TIP0082",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "3/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "TIP0123",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "5/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA I",
+          "situacao": "APROVADO",
+          "codigo": "TIP8423",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "5/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_030.pdf",
+      "chars": 2598,
+      "sha256": "597f732774ee23e4e36f42919cfef05c87b1972005d9a73ec3a09ebf810ac8f9"
+    },
+    {
+      "student_key": "A016",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA DE TELEINFORMÁTICA",
+      "average": 0.0,
+      "start": null,
+      "records": [],
+      "source": "documento_031.pdf",
+      "chars": 2079,
+      "sha256": "5dc16f839e81896356de35e136830855669b6f7d260dee8b77ade682fc9c7dcc",
+      "records_count": 0
+    },
+    {
+      "student_key": "A017",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA DE TELEINFORMÁTICA",
+      "average": 0.0,
+      "start": null,
+      "records": [],
+      "source": "documento_032.pdf",
+      "chars": 2620,
+      "sha256": "278fed06cba6b81a40647c7b27d6d2d6628deab9b1891c0ae612222a00dcf839",
+      "records_count": 0
+    },
+    {
+      "student_key": "A017",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA DE TELEINFORMÁTICA",
+      "average": 0.0,
+      "start": null,
+      "records": [],
+      "source": "documento_033.pdf",
+      "chars": 2497,
+      "sha256": "f9e8676bac1b808c166e7c6bae7720e454a0203dd8729250fa87bfcbd2fffb1d"
+    }
+  ],
+  "unique_students": [
+    {
+      "student_key": "A001",
+      "institution": "Estácio",
+      "program": "ANÁLISE E DESENVOLVIMENTO DE SISTEMAS",
+      "average": null,
+      "start": null,
+      "records": [
+        {
+          "inicio": "2013.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "ISENTO",
+          "codigo": "CCT0307",
+          "cr": null,
+          "freq": null,
+          "nota": null,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2013.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "ISENTO",
+          "codigo": "CCT0308",
+          "cr": null,
+          "freq": null,
+          "nota": null,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2013.2",
+          "componente": "MATEMÁTICA APLICADA À COMPUTAÇÃO",
+          "situacao": "APROVADO",
+          "codigo": "CCT0350",
+          "cr": null,
+          "freq": null,
+          "nota": 6.0,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2013.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "ISENTO",
+          "codigo": "CCT0411",
+          "cr": null,
+          "freq": null,
+          "nota": null,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2013.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "ISENTO",
+          "codigo": "CCT0412",
+          "cr": null,
+          "freq": null,
+          "nota": null,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2013.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "ISENTO",
+          "codigo": "CCT0413",
+          "cr": null,
+          "freq": null,
+          "nota": null,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2013.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "ISENTO",
+          "codigo": "CCT0414",
+          "cr": null,
+          "freq": null,
+          "nota": null,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2013.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0457",
+          "cr": null,
+          "freq": null,
+          "nota": 7.3,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2013.2",
+          "componente": "LÍNGUA PORTUGUESA",
+          "situacao": "REPROVADO",
+          "codigo": "CEL0014",
+          "cr": null,
+          "freq": null,
+          "nota": 4.3,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2014.1",
+          "componente": "MODELAGEM DE DADOS",
+          "situacao": "APROVADO",
+          "codigo": "CCT0273",
+          "cr": null,
+          "freq": null,
+          "nota": 7.0,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2014.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0416",
+          "cr": null,
+          "freq": null,
+          "nota": 7.8,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2014.1",
+          "componente": "LÍNGUA PORTUGUESA",
+          "situacao": "REPROVADO",
+          "codigo": "CEL0014",
+          "cr": null,
+          "freq": null,
+          "nota": 5.0,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2014.1",
+          "componente": "PLANEJAMENTO DE CARREIRA E SUCESSO PROFISSIONAL",
+          "situacao": "APROVADO",
+          "codigo": "GST0917",
+          "cr": null,
+          "freq": null,
+          "nota": 6.5,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2018.1",
+          "componente": "IMPLEMENTAÇÃO DE BANCO DE DADOS",
+          "situacao": "APROVADO",
+          "codigo": "CCT0083",
+          "cr": null,
+          "freq": null,
+          "nota": 6.7,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2018.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0109",
+          "cr": null,
+          "freq": null,
+          "nota": 8.1,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2018.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0313",
+          "cr": null,
+          "freq": null,
+          "nota": 8.7,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2018.1",
+          "componente": "TECNOLOGIAS PARA INTERNET II",
+          "situacao": "APROVADO",
+          "codigo": "CCT0423",
+          "cr": null,
+          "freq": null,
+          "nota": 6.0,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2018.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0431",
+          "cr": null,
+          "freq": null,
+          "nota": 8.0,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2018.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0432",
+          "cr": null,
+          "freq": null,
+          "nota": 10.0,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2018.1",
+          "componente": "LÍNGUA PORTUGUESA",
+          "situacao": "APROVADO",
+          "codigo": "CEL0014",
+          "cr": null,
+          "freq": null,
+          "nota": 8.0,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2018.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "GST0056",
+          "cr": null,
+          "freq": null,
+          "nota": 10.0,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2018.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0080",
+          "cr": null,
+          "freq": null,
+          "nota": 8.3,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2018.2",
+          "componente": "PROGRAMAÇÃO II",
+          "situacao": "APROVADO",
+          "codigo": "CCT0418",
+          "cr": null,
+          "freq": null,
+          "nota": 7.0,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2018.2",
+          "componente": "SISTEMAS OPERACIONAIS",
+          "situacao": "APROVADO",
+          "codigo": "CCT0311",
+          "cr": null,
+          "freq": null,
+          "nota": 7.0,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2018.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0316",
+          "cr": null,
+          "freq": null,
+          "nota": 8.0,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2018.2",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0433",
+          "cr": null,
+          "freq": null,
+          "nota": 8.0,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2019.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0281",
+          "cr": null,
+          "freq": null,
+          "nota": 7.8,
+          "fim": null,
+          "ch": 44
+        },
+        {
+          "inicio": "2019.1",
+          "componente": "CENÁRIOS DE TECNOLOGIA DA INFORMAÇÃO",
+          "situacao": "APROVADO",
+          "codigo": "CCT0410",
+          "cr": null,
+          "freq": null,
+          "nota": 7.0,
+          "fim": null,
+          "ch": 88
+        },
+        {
+          "inicio": "2019.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0462",
+          "cr": null,
+          "freq": null,
+          "nota": 9.0,
+          "fim": null,
+          "ch": 176
+        },
+        {
+          "inicio": "2019.1",
+          "componente": "Disciplina de graduação",
+          "situacao": "APROVADO",
+          "codigo": "CCT0425",
+          "cr": null,
+          "freq": null,
+          "nota": 7.0,
+          "fim": null,
+          "ch": 88
+        }
+      ],
+      "source": "documento_001.pdf",
+      "chars": 7432,
+      "sha256": "717e27af6096d9e38c68aa36e0c9ca9efbc64aef575a6bce94bb5e5056f546e3",
+      "records_count": 30
+    },
+    {
+      "student_key": "A002",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA ELÉTRICA",
+      "average": 8.41,
+      "start": null,
+      "records": [
+        {
+          "inicio": "7/2023",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Ciência de dados aplicada à saúde",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.0,
+          "fim": "12/2023",
+          "ch": 64
+        },
+        {
+          "inicio": "7/2023",
+          "componente": "SEMINÁRIOS EM PROCESSAMENTO DA ENERGIA",
+          "situacao": "APROVADO",
+          "codigo": "THP7199",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "12/2023",
+          "ch": 64
+        },
+        {
+          "inicio": "7/2023",
+          "componente": "ENGENHARIA DE SOFTWARE",
+          "situacao": "APROVADO",
+          "codigo": "TIP8415",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.4,
+          "fim": "12/2023",
+          "ch": 64
+        },
+        {
+          "inicio": "7/2023",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 75.0,
+          "nota": 8.0,
+          "fim": "12/2023",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2024",
+          "componente": "ESTÁGIO DE DOCÊNCIA II",
+          "situacao": "APROVADO",
+          "codigo": "THP0196",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "9/2024",
+          "ch": 64
+        },
+        {
+          "inicio": "10/2024",
+          "componente": "ESTÁGIO DE DOCÊNCIA III",
+          "situacao": "APROVADO",
+          "codigo": "THP0213",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "3/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.5,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Estudos Avançados Smart Grid e Smart Home",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "CONTROLE ADAPTATIVO PREDITIVO",
+          "situacao": "APROVADO",
+          "codigo": "THP7911",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 7.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.0,
+          "fim": "8/2025",
+          "ch": 64
+        }
+      ],
+      "source": "documento_002.pdf",
+      "chars": 3933,
+      "sha256": "75f62f5eb5e3cc3fbfd0e1ab1119136d55f476d383d8f9e1d16adab261259527",
+      "records_count": 10
+    },
+    {
+      "student_key": "A003",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.88,
+      "start": null,
+      "records": [
+        {
+          "inicio": "2/2024",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 90.62,
+          "nota": 10.0,
+          "fim": "9/2024",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2024",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "9/2024",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2024",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "10/2024",
+          "ch": 64
+        },
+        {
+          "inicio": "10/2024",
+          "componente": "ESTÁGIO DE DOCÊNCIA II",
+          "situacao": "APROVADO",
+          "codigo": "THP0196",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "3/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "10/2024",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 90.62,
+          "nota": 9.5,
+          "fim": "3/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA III",
+          "situacao": "APROVADO",
+          "codigo": "THP0213",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "10/2024",
+          "componente": "PROFICIÊNCIA EM LÍNGUA ESTRANGEIRA",
+          "situacao": "APROVADO",
+          "codigo": "THP5555",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "12/2025",
+          "ch": 16
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "SEMINÁRIOS EM PROCESSAMENTO DA ENERGIA",
+          "situacao": "REPROVADO",
+          "codigo": "THP7199",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_003.pdf",
+      "chars": 3219,
+      "sha256": "f25756d10aa72adb482bf66ae303f6d554da0958abccd8cdf303fe7f16733560",
+      "records_count": 8
+    },
+    {
+      "student_key": "A004",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA DE TELEINFORMÁTICA",
+      "average": 9.75,
+      "start": null,
+      "records": [
+        {
+          "inicio": "10/2024",
+          "componente": "PROFICIÊNCIA EM LÍNGUA ESTRANGEIRA",
+          "situacao": "APROVADO",
+          "codigo": "TIP5555",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "10/2024",
+          "ch": 16
+        },
+        {
+          "inicio": "10/2024",
+          "componente": "ESTÁGIO DE DOCÊNCIA II",
+          "situacao": "APROVADO",
+          "codigo": "TIP0189",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "3/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "10/2024",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA I",
+          "situacao": "APROVADO",
+          "codigo": "TIP8423",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "3/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA III",
+          "situacao": "APROVADO",
+          "codigo": "TIP0206",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA II",
+          "situacao": "APROVADO",
+          "codigo": "TIP8424",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA III",
+          "situacao": "APROVADO",
+          "codigo": "TIP8425",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA IV",
+          "situacao": "APROVADO",
+          "codigo": "TIP8426",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_004.pdf",
+      "chars": 3129,
+      "sha256": "efbfb41b3bd8d43721d9fc69e7c0a8321f8570f26b952687a2c11d72872f3a71",
+      "records_count": 9
+    },
+    {
+      "student_key": "A005",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA ELÉTRICA",
+      "average": 7.63,
+      "start": null,
+      "records": [
+        {
+          "inicio": "10/2024",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 90.62,
+          "nota": 8.5,
+          "fim": "3/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "METODOLOGIA E REDAÇÃO CIENTÍFICA INTERNACIONAL",
+          "situacao": "APROVADO",
+          "codigo": "TIP8413",
+          "cr": 2,
+          "freq": 93.75,
+          "nota": 9.3,
+          "fim": "7/2025",
+          "ch": 32
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 7.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Estudos Avançados Smart Grid e Smart Home",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 7.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 7.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "RECONHECIMENTO DE PADRÕES",
+          "situacao": "APROVADO",
+          "codigo": "TIP8311",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 7.8,
+          "fim": "4/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_005.pdf",
+      "chars": 3025,
+      "sha256": "c6a6f31910dda9faf91145590c2d9b52de8c8ca24e2787774195eca03bcbc178",
+      "records_count": 6
+    },
+    {
+      "student_key": "A006",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.5,
+      "start": null,
+      "records": [
+        {
+          "inicio": "3/2025",
+          "componente": "PROFICIÊNCIA EM LÍNGUA ESTRANGEIRA",
+          "situacao": "APROVADO",
+          "codigo": "THP5555",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 16
+        },
+        {
+          "inicio": "4/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "4/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Estudos Avançados Smart Grid e Smart Home",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "4/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA II",
+          "situacao": "APROVADO",
+          "codigo": "THP0196",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "SEMINÁRIOS EM PROCESSAMENTO DA ENERGIA",
+          "situacao": "APROVADO",
+          "codigo": "THP7199",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTÁGIO DE DOCÊNCIA III",
+          "situacao": "APROVADO",
+          "codigo": "THP0213",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_006.pdf",
+      "chars": 3203,
+      "sha256": "2b13ca7b17528d376d85b7534586878fd4406648e4a5bf1db09d705b4a4eaa10",
+      "records_count": 9
+    },
+    {
+      "student_key": "A007",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 8.0,
+      "start": null,
+      "records": [
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2026",
+          "ch": 16
+        }
+      ],
+      "source": "documento_007.pdf",
+      "chars": 2924,
+      "sha256": "0f03d21396cc357ef5b974f339eaeda81f0bf1dc9bd7ed41b71d33b8000d88da",
+      "records_count": 4
+    },
+    {
+      "student_key": "A008",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.8,
+      "start": null,
+      "records": [
+        {
+          "inicio": "3/2025",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 16
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Estudos Avançados Smart Grid e Smart Home",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "1/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_008.pdf",
+      "chars": 2905,
+      "sha256": "293615c990c6b92808efaac0e87f85e00b637cae83c80a8fd211138686ff651a",
+      "records_count": 7
+    },
+    {
+      "student_key": "A009",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA DE TELEINFORMÁTICA",
+      "average": 9.6,
+      "start": null,
+      "records": [
+        {
+          "inicio": "3/2025",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "TIP0082",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "5/2025",
+          "ch": 16
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Estudos Avançados Smart Grid e Smart Home",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2025",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA I",
+          "situacao": "APROVADO",
+          "codigo": "TIP8423",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2025",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "QUALIFICAÇÃO DE MESTRADO",
+          "situacao": "APROVADO",
+          "codigo": "TIP7066",
+          "cr": 2,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 32
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.5,
+          "fim": "1/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_009.pdf",
+      "chars": 2932,
+      "sha256": "8f89f8b01427efe01fa4cad4e984876952c811e130e6cec31f68b5e2674d77e0",
+      "records_count": 8
+    },
+    {
+      "student_key": "A010",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.75,
+      "start": null,
+      "records": [
+        {
+          "inicio": "8/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA II",
+          "situacao": "APROVADO",
+          "codigo": "THP0196",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTÁGIO DE DOCÊNCIA III",
+          "situacao": "APROVADO",
+          "codigo": "THP0213",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "6/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_010.pdf",
+      "chars": 2783,
+      "sha256": "57f59e9ebe7cfeb0114ad34835c3430ed5db7bee0ed5204994a0e02d492921e3",
+      "records_count": 6
+    },
+    {
+      "student_key": "A011",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.3,
+      "start": null,
+      "records": [
+        {
+          "inicio": "1/2026",
+          "componente": "QUALIFICAÇÃO",
+          "situacao": "APROVADO",
+          "codigo": "THP0031",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7077",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "SEMINÁRIOS EM PROCESSAMENTO DA ENERGIA",
+          "situacao": "APROVADO",
+          "codigo": "THP7199",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+          "situacao": "APROVADO",
+          "codigo": "TIP8477",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 10.0,
+          "fim": "1/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "8/2025",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.0,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 84.37,
+          "nota": 9.5,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Análise e Controle de Sistemas Não Lineares",
+          "situacao": "APROVADO",
+          "codigo": "THP7266",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 8.0,
+          "fim": "7/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_011.pdf",
+      "chars": 2970,
+      "sha256": "92ddbc9820c71314e463a71a769632cf8dbe54cd7febe1d04c08054f24c8e5cc",
+      "records_count": 9
+    },
+    {
+      "student_key": "A012",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA ELÉTRICA",
+      "average": 7.77,
+      "start": null,
+      "records": [
+        {
+          "inicio": "4/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.0,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2026",
+          "componente": "DISPOSITIVOS OPTOELETRÔNICOS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7155",
+          "cr": 4,
+          "freq": 98.43,
+          "nota": 9.0,
+          "fim": "7/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2026",
+          "componente": "FILTRAGEM ADAPTATIVA",
+          "situacao": "APROVADO",
+          "codigo": "TIP7188",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 5.3,
+          "fim": "7/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_012.pdf",
+      "chars": 2491,
+      "sha256": "b72aaf2578087bc3218e8cbc48ea33599b325f6e2ba875930d6c5683534b5759",
+      "records_count": 3
+    },
+    {
+      "student_key": "A013",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 9.25,
+      "start": null,
+      "records": [
+        {
+          "inicio": "2/2026",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "THP0117",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+          "situacao": "APROVADO",
+          "codigo": "THP7244",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.5,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "3/2026",
+          "componente": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+          "situacao": "APROVADO",
+          "codigo": "TIP7211",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": 9.0,
+          "fim": "6/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "THP0090",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "8/2026",
+          "ch": 16
+        }
+      ],
+      "source": "documento_013.pdf",
+      "chars": 2638,
+      "sha256": "050702778734166858c7b46660387aa1c6e89802678f4eb069e2f7627f2cccc9",
+      "records_count": 4
+    },
+    {
+      "student_key": "A014",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA ELÉTRICA",
+      "average": 0.0,
+      "start": null,
+      "records": [],
+      "source": "documento_014.pdf",
+      "chars": 2464,
+      "sha256": "cc6f59bfefee6f74d18a8c8bdff7090adb1ac5a6f42c5277db30118c92822e44",
+      "records_count": 0
+    },
+    {
+      "student_key": "A015",
+      "institution": "UFC",
+      "program": "MESTRADO EM ENGENHARIA DE TELEINFORMÁTICA",
+      "average": 0.0,
+      "start": null,
+      "records": [
+        {
+          "inicio": "2/2026",
+          "componente": "PROFICIÊNCIA",
+          "situacao": "APROVADO",
+          "codigo": "TIP0082",
+          "cr": 1,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "3/2026",
+          "ch": 16
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ESTÁGIO DE DOCÊNCIA I",
+          "situacao": "APROVADO",
+          "codigo": "TIP0123",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "5/2026",
+          "ch": 64
+        },
+        {
+          "inicio": "5/2026",
+          "componente": "QUALIFICAÇÃO DE MESTRADO",
+          "situacao": "APROVADO",
+          "codigo": "TIP7066",
+          "cr": 2,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "5/2026",
+          "ch": 32
+        },
+        {
+          "inicio": "2/2026",
+          "componente": "ATIVIDADES DE ENSINO E PESQUISA I",
+          "situacao": "APROVADO",
+          "codigo": "TIP8423",
+          "cr": 4,
+          "freq": 100.0,
+          "nota": null,
+          "fim": "5/2026",
+          "ch": 64
+        }
+      ],
+      "source": "documento_015.pdf",
+      "chars": 2629,
+      "sha256": "f6715133b5a98670a3ba72fdc8a70d2f4a9a305cd8f2b152cead2792bfe20599",
+      "records_count": 4
+    },
+    {
+      "student_key": "A016",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA DE TELEINFORMÁTICA",
+      "average": 0.0,
+      "start": null,
+      "records": [],
+      "source": "documento_016.pdf",
+      "chars": 2079,
+      "sha256": "5dc16f839e81896356de35e136830855669b6f7d260dee8b77ade682fc9c7dcc",
+      "records_count": 0
+    },
+    {
+      "student_key": "A017",
+      "institution": "UFC",
+      "program": "DOUTORADO EM ENGENHARIA DE TELEINFORMÁTICA",
+      "average": 0.0,
+      "start": null,
+      "records": [],
+      "source": "documento_017.pdf",
+      "chars": 2620,
+      "sha256": "278fed06cba6b81a40647c7b27d6d2d6628deab9b1891c0ae612222a00dcf839",
+      "records_count": 0
+    }
+  ]
+}

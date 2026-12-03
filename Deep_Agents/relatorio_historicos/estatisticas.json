@@ -1,0 +1,229 @@
+{
+  "files": 33,
+  "unique_students": 17,
+  "duplicate_files": 16,
+  "records": 117,
+  "grades_n": 74,
+  "grade_mean": 8.524324324324324,
+  "grade_median": 9.0,
+  "grade_sd": 1.3817609184799584,
+  "grade_min": 4.3,
+  "grade_max": 10.0,
+  "approval_rate": 0.9230769230769231,
+  "numeric_freq_n": 87,
+  "spearman_rho": 0.09635505338095822,
+  "spearman_p": 0.5056337428031592,
+  "spearman_n": 50,
+  "kruskal_h": 23.453660382332867,
+  "kruskal_p": 3.247909754709262e-05,
+  "kruskal_groups": 4,
+  "student_categories": {
+    "Graduação": 1,
+    "Mestrado": 7,
+    "Doutorado": 9
+  },
+  "top_disciplines": [
+    {
+      "code": "THP7244",
+      "institution": "UFC",
+      "name": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+      "students": 12,
+      "occurrences": 12
+    },
+    {
+      "code": "TIP7211",
+      "institution": "UFC",
+      "name": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+      "students": 11,
+      "occurrences": 11
+    },
+    {
+      "code": "THP7077",
+      "institution": "UFC",
+      "name": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+      "students": 8,
+      "occurrences": 8
+    },
+    {
+      "code": "THP7266",
+      "institution": "UFC",
+      "name": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Estudos Avançados Smart Grid e Smart Home",
+      "students": 7,
+      "occurrences": 7
+    },
+    {
+      "code": "TIP8477",
+      "institution": "UFC",
+      "name": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+      "students": 6,
+      "occurrences": 6
+    },
+    {
+      "code": "THP0090",
+      "institution": "UFC",
+      "name": "PROFICIÊNCIA",
+      "students": 4,
+      "occurrences": 4
+    },
+    {
+      "code": "THP0117",
+      "institution": "UFC",
+      "name": "ESTÁGIO DE DOCÊNCIA I",
+      "students": 4,
+      "occurrences": 4
+    },
+    {
+      "code": "THP0196",
+      "institution": "UFC",
+      "name": "ESTÁGIO DE DOCÊNCIA II",
+      "students": 4,
+      "occurrences": 4
+    },
+    {
+      "code": "THP0213",
+      "institution": "UFC",
+      "name": "ESTÁGIO DE DOCÊNCIA III",
+      "students": 4,
+      "occurrences": 4
+    },
+    {
+      "code": "THP7199",
+      "institution": "UFC",
+      "name": "SEMINÁRIOS EM PROCESSAMENTO DA ENERGIA",
+      "students": 4,
+      "occurrences": 4
+    }
+  ],
+  "lowest_average_disciplines": [
+    {
+      "code": "CEL0014",
+      "institution": "Estácio",
+      "name": "LÍNGUA PORTUGUESA",
+      "n_grades": 3,
+      "average": 5.766666666666667,
+      "minimum": 4.3
+    },
+    {
+      "code": "THP7244",
+      "institution": "UFC",
+      "name": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA II - Processamento e análise de Biossinais",
+      "n_grades": 12,
+      "average": 9.125,
+      "minimum": 7.0
+    },
+    {
+      "code": "THP7266",
+      "institution": "UFC",
+      "name": "ESTUDOS ESPECIAIS EM ENGENHARIA ELÉTRICA III - Estudos Avançados Smart Grid e Smart Home",
+      "n_grades": 7,
+      "average": 9.142857142857142,
+      "minimum": 7.0
+    },
+    {
+      "code": "TIP8477",
+      "institution": "UFC",
+      "name": "TÓPICOS AVANÇADOS EM PROCESSAMENTO DIGITAL DE IMAGENS",
+      "n_grades": 6,
+      "average": 9.166666666666666,
+      "minimum": 8.0
+    },
+    {
+      "code": "THP7077",
+      "institution": "UFC",
+      "name": "ESTUDOS ESPECIAIS EM PROCESSAMENTO DA ENERGIA - Processamento e Análise de Biossinais",
+      "n_grades": 8,
+      "average": 9.3125,
+      "minimum": 8.5
+    },
+    {
+      "code": "TIP7211",
+      "institution": "UFC",
+      "name": "PROCESSAMENTO E ANÁLISE DE IMAGENS DIGITAIS",
+      "n_grades": 11,
+      "average": 9.318181818181818,
+      "minimum": 7.0
+    }
+  ],
+  "lowest_observed_disciplines": [
+    {
+      "code": "CEL0014",
+      "institution": "Estácio",
+      "name": "LÍNGUA PORTUGUESA",
+      "n_grades": 3,
+      "average": 5.766666666666667,
+      "minimum": 4.3
+    },
+    {
+      "code": "TIP7188",
+      "institution": "UFC",
+      "name": "FILTRAGEM ADAPTATIVA",
+      "n_grades": 1,
+      "average": 5.3,
+      "minimum": 5.3
+    },
+    {
+      "code": "CCT0350",
+      "institution": "Estácio",
+      "name": "MATEMÁTICA APLICADA À COMPUTAÇÃO",
+      "n_grades": 1,
+      "average": 6.0,
+      "minimum": 6.0
+    },
+    {
+      "code": "CCT0423",
+      "institution": "Estácio",
+      "name": "TECNOLOGIAS PARA INTERNET II",
+      "n_grades": 1,
+      "average": 6.0,
+      "minimum": 6.0
+    },
+    {
+      "code": "GST0917",
+      "institution": "Estácio",
+      "name": "PLANEJAMENTO DE CARREIRA E SUCESSO PROFISSIONAL",
+      "n_grades": 1,
+      "average": 6.5,
+      "minimum": 6.5
+    },
+    {
+      "code": "CCT0083",
+      "institution": "Estácio",
+      "name": "IMPLEMENTAÇÃO DE BANCO DE DADOS",
+      "n_grades": 1,
+      "average": 6.7,
+      "minimum": 6.7
+    },
+    {
+      "code": "CCT0273",
+      "institution": "Estácio",
+      "name": "MODELAGEM DE DADOS",
+      "n_grades": 1,
+      "average": 7.0,
+      "minimum": 7.0
+    },
+    {
+      "code": "CCT0311",
+      "institution": "Estácio",
+      "name": "SISTEMAS OPERACIONAIS",
+      "n_grades": 1,
+      "average": 7.0,
+      "minimum": 7.0
+    },
+    {
+      "code": "CCT0410",
+      "institution": "Estácio",
+      "name": "CENÁRIOS DE TECNOLOGIA DA INFORMAÇÃO",
+      "n_grades": 1,
+      "average": 7.0,
+      "minimum": 7.0
+    },
+    {
+      "code": "CCT0418",
+      "institution": "Estácio",
+      "name": "PROGRAMAÇÃO II",
+      "n_grades": 1,
+      "average": 7.0,
+      "minimum": 7.0
+    }
+  ]
+}
